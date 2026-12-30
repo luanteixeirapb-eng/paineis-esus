@@ -1,0 +1,20 @@
+{
+  "municipio": "Imaculada-PB",
+  "unidade": "UBS-Santo-Agostinho",
+  "versao_kit": "6.1",
+  "intervalo_ms": 15000,
+  "banners": [
+    {
+      "id": "01-vacinacao",
+      "titulo": "Dia Nacional da Vacinação",
+      "url": "https://SEU_DOMINIO_OU_REPO/imaculada/banners/01-vacinacao.jpg",
+      "ativo": true
+    },
+    {
+      "id": "02-dezembro-vermelho",
+      "titulo": "Dezembro Vermelho",
+      "url": "https://SEU_DOMINIO_OU_REPO/imaculada/banners/02-dezembro-vermelho.jpg",
+      "ativo": true
+    }
+  ]
+}
